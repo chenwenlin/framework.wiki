@@ -1,3 +1,4 @@
+# 设计模式
 - 创建型
   * 工厂模式（Factory Pattern）
   * 抽象工厂模式（Abstract Factory Pattern）
